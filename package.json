@@ -1,0 +1,12 @@
+{
+  "name": "chichi-event-planning",
+  "version": "1.0.0",
+  "description": "Aurélle Events — event planner website with curated vendor marketplace, concierge suggestions and booking requests.",
+  "scripts": {
+    "dev": "live-server --port=5173 --open=/index.html",
+    "start": "live-server --port=5173 --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.0"
+  }
+}
